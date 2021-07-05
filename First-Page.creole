@@ -1,0 +1,3 @@
+# ## ### # # # Welcome to the py_proj wiki!
+
+This is the first page of the wiki that should instruct how-to conduct development
